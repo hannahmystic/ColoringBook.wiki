@@ -7,6 +7,7 @@ Work on color picker and SVG functionality | Completed by Mike
 Fix header to have overlapping text links | Completed by Veronica
 Link download function into new header | Completed by Mike
 Design new icons for save, print, and share | Completed by Sarah
+Complete IDM Git Practice Challenge #3 | Completed by Jake (Solution dispersed to team afterward)
 
 
 
