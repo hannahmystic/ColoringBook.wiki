@@ -13,6 +13,8 @@ Lock outlines so they cannot be colored | Mike
 Arrow button functionality | Jake
 Load in other images | Jake
 Optimize into node.js and gulp | Veronica
+Misc. bug fixes | Veronica
+Brought munchkins to team meeting | Hannah
 
 
 
